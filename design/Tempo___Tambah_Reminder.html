@@ -1,0 +1,234 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tempo — Tambah Reminder</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="05a4afe2e57da8eb===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'sidebar-pill': '#262626',
+        'on-sidebar-pill': '#FFFFFF',
+        'sidebar-pill-muted': '#A1A1AA',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#92400E',
+        'light-primary': '#000000',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B1B1E',
+        'light-on-primary-container': '#E4E1E6',
+        'light-secondary': '#5F5E5F',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E5E1E3',
+        'light-on-secondary-container': '#313031',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F6F7F8',
+        'light-on-background': '#1A1B22',
+        'light-surface': '#F6F7F8',
+        'light-surface-dim': '#D8DCE0',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F3F5',
+        'light-surface-container': '#EBEEF0',
+        'light-surface-container-high': '#E4E7EA',
+        'light-surface-container-highest': '#DDE1E4',
+        'light-on-surface': '#1A1B22',
+        'light-surface-variant': '#E2E5E8',
+        'light-on-surface-variant': '#5F5E66',
+        'light-outline': '#77767B',
+        'light-outline-variant': '#E2E5E8',
+        'light-inverse-surface': '#2F3038',
+        'light-inverse-on-surface': '#F1F3F5',
+        'dark-primary': '#C8C5CA',
+        'dark-on-primary': '#303033',
+        'dark-primary-container': '#18181B',
+        'dark-on-primary-container': '#E4E1E6',
+        'dark-secondary': '#C9C6C7',
+        'dark-on-secondary': '#313031',
+        'dark-secondary-container': '#474648',
+        'dark-on-secondary-container': '#E5E1E3',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#12131A',
+        'dark-on-background': '#E3E1EC',
+        'dark-surface': '#12131A',
+        'dark-surface-dim': '#12131A',
+        'dark-surface-bright': '#383941',
+        'dark-surface-container-lowest': '#0D0E15',
+        'dark-surface-container-low': '#1A1B22',
+        'dark-surface-container': '#1E1F26',
+        'dark-surface-container-high': '#292931',
+        'dark-surface-container-highest': '#33343C',
+        'dark-on-surface': '#E3E1EC',
+        'dark-surface-variant': '#47464B',
+        'dark-on-surface-variant': '#C8C5CB',
+        'dark-outline': '#919095',
+        'dark-outline-variant': '#47464B',
+        'dark-inverse-surface': '#E3E1EC',
+        'dark-inverse-on-surface': '#2F3038',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Alata"', 'sans-serif'],
+        'headline': ['"Alata"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '400' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="relative min-h-screen flex flex-col lg:flex-row bg-light-surface">
+
+    <!-- Background Shell (Dimmed) -->
+    <aside aria-hidden="true" class="lg:w-28 shrink-0 flex lg:flex-col items-center justify-between lg:justify-start gap-6 px-6 py-5 lg:py-8 pointer-events-none">
+      <div class="flex items-center justify-center w-11 h-11 rounded-md bg-light-primary text-light-on-primary">
+        <span data-design-text-token="title-md" class="font-headline text-title-md">T</span>
+      </div>
+      <div class="flex lg:flex-col items-center gap-3 lg:gap-4 rounded-full bg-sidebar-pill p-2 shadow-lg">
+        <div class="flex items-center justify-center w-11 h-11 rounded-full bg-on-sidebar-pill text-sidebar-pill">
+          <span class="material-symbols-outlined text-title-md">add</span>
+        </div>
+        <div class="flex items-center justify-center w-11 h-11 rounded-full text-sidebar-pill-muted">
+          <span class="material-symbols-outlined text-title-md">grid_view</span>
+        </div>
+        <div class="flex items-center justify-center w-11 h-11 rounded-full text-sidebar-pill-muted">
+          <span class="material-symbols-outlined text-title-md">schedule</span>
+        </div>
+        <div class="flex items-center justify-center w-11 h-11 rounded-full text-sidebar-pill-muted">
+          <span class="material-symbols-outlined text-title-md">folder</span>
+        </div>
+        <div class="flex items-center justify-center w-11 h-11 rounded-full text-sidebar-pill-muted">
+          <span class="material-symbols-outlined text-title-md">settings</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Scrim + Centered Modal -->
+    <main class="flex-1 min-h-screen flex items-center justify-center p-6 bg-light-on-surface/20">
+      <section aria-labelledby="tambah-title" class="w-full max-w-xl rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-7 shadow-xl flex flex-col gap-5">
+        <header class="flex items-start justify-between gap-4">
+          <div class="flex flex-col gap-1">
+            <h1 id="tambah-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Tambah reminder</h1>
+            
+          </div>
+          <button type="button" aria-label="Tutup dialog" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low text-light-on-surface-variant hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+          </button>
+        </header>
+
+        <form onsubmit="event.preventDefault();" class="flex flex-col gap-4">
+          <div class="flex flex-col gap-1.5">
+            <label for="input-nama" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Nama reminder *</label>
+            <input id="input-nama" type="text" placeholder="Contoh: Bayar langganan internet" class="rounded-md px-3.5 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-0 bg-light-surface-container border-0">
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="input-kategori" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Kategori</label>
+            <div class="flex items-center gap-2.5">
+              <select id="input-kategori" class="flex-1 rounded-md px-3.5 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0 bg-light-surface-container border-0">
+                <option selected>Umum</option>
+              </select>
+              
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="input-utama" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Catatan utama · <span class="text-light-on-surface-variant font-normal">akan ditampilkan tebal</span></label>
+            <input id="input-utama" type="text" placeholder="Contoh: Rp59.000/bulan" class="rounded-md px-3.5 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-0 bg-light-surface-container border-0">
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="input-kecil" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Catatan kecil</label>
+            <textarea id="input-kecil" rows="3" placeholder="Detail singkat (maks. 140 karakter)" class="rounded-md px-3.5 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-0 bg-light-surface-container border-0"></textarea>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">0/140 karakter</span>
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="input-deadline" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Batas waktu / deadline *</label>
+            <div class="relative flex items-center">
+              <input id="input-deadline" type="text" value="10/12/2026 17:00" class="w-full rounded-md pl-3.5 pr-10 py-2.5 font-body text-body-md text-light-on-surface tabular-nums focus:border-light-primary focus:ring-0 bg-light-surface-container border-0">
+              <span class="material-symbols-outlined text-title-md text-light-on-surface-variant absolute right-3.5 pointer-events-none" aria-hidden="true">calendar_today</span>
+            </div>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Tanggal dan jam ini menjadi acuan hitung mundur serta daftar Important.</span>
+          </div>
+
+          <footer class="flex items-center justify-end gap-3 mt-2 pt-4 border-t border-light-outline-variant">
+            <button type="button" class="rounded-full border border-light-outline-variant px-5 py-2.5 text-light-on-surface hover:bg-light-surface-container-low">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Batal</span>
+            </button>
+            <button type="submit" class="rounded-full bg-light-primary text-light-on-primary px-5 py-2.5 hover:bg-light-primary-container">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Simpan reminder</span>
+            </button>
+          </footer>
+        </form>
+      </section>
+    </main>
+
+  </div>
+
+
+
+</body></html>
