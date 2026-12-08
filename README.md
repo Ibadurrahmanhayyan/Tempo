@@ -1,7 +1,5 @@
 # Tempo — Personal Reminder App
 
-A clean, modern reminder/deadline tracker.
-
 ## Features
 
 - **Reminders**: Add, edit, mark done, extend deadlines
