@@ -1,5 +1,7 @@
 # Tempo — Personal Reminder App
 
+A simple app that helps you remember important things
+
 ## Features
 
 - **Reminders**: Add, edit, mark done, extend deadlines
